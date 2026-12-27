@@ -62,3 +62,4 @@ Set the vault auto-lock timer to a few minutes on day one and stick with it. It 
 Bitwarden is a trademark of Bitwarden, Inc. Bitwarden Portable Desktop is an independent project and is not affiliated with or endorsed by Bitwarden, Inc. Behaviour and available options may differ between releases of the portable build.
 
 <!-- m:045f880436 -->
+
